@@ -8,6 +8,10 @@ import {
   generateCrewType,
   generateBotCrewInjury,
   generateOrganicCrewInjury,
+  generateMilitaryWeapon,
+  generateLowTechWeapon,
+  generateGear,
+  generateGadget,
 } from "@/generators/api";
 
 export function CrewTab(): React.ReactElement {
@@ -22,6 +26,12 @@ export function CrewTab(): React.ReactElement {
 
       <Section title="Equipment">
         <Generator id="crew-equipment" label="Generate equipment" onGenerate={generateCrewEquipment} />
+        <Section title="Extra">
+          <Generator id="extra-military-weapon" label="Military weapon" onGenerate={generateMilitaryWeapon} />
+          <Generator id="extra-low-tech-weapon" label="Low-tech weapon" onGenerate={generateLowTechWeapon} />
+          <Generator id="extra-gear" label="Gear" onGenerate={generateGear} />
+          <Generator id="extra-gadget" label="Gadget" onGenerate={generateGadget} />
+        </Section>
       </Section>
 
       <Section title="Injuries">

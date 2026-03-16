@@ -11,6 +11,14 @@ export const generateCrewMotivation = (): string => getValue(rollD100(), gen.gen
 
 export const generateCrewClass = (): string => getValue(rollD100(), gen.generators["Class Table"]);
 
+export const generateMilitaryWeapon = (): string => getValue(rollD100(), gen.generators["Military Weapon Table"]);
+
+export const generateLowTechWeapon = (): string => getValue(rollD100(), gen.generators["Low Tech Weapon Table"]);
+
+export const generateGear = (): string => getValue(rollD100(), gen.generators["Gear Table"]);
+
+export const generateGadget = (): string => getValue(rollD100(), gen.generators["Gadget Table"]);
+
 export const generateCrewEquipment = (): string =>
   [
     getValue(rollD100(), gen.generators["Military Weapon Table"]),
