@@ -19,8 +19,8 @@ function App(): React.ReactElement {
 
   return (
     <GeneratorStoreProvider>
-      <div className="min-h-screen bg-background">
-        <main className="mx-auto max-w-3xl">{tabContent[activeTab]}</main>
+      <div className="h-screen overflow-y-auto bg-background">
+        <main className="mx-auto max-w-3xl pb-16">{tabContent[activeTab]}</main>
         <TabNavigation activeTab={activeTab} onTabChange={setActiveTab} />
       </div>
     </GeneratorStoreProvider>
